@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f766e,50:6b46c1,100:b91c1c&amp;height=190&amp;section=header&amp;text=Nguyen%20Minh%20Quan&amp;fontSize=44&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Homelab%20%C2%B7%20Lu%E1%BA%ADt%20Vi%E1%BB%87t%20Nam%20%C2%B7%20Q%20Kit&amp;descSize=18&amp;descAlignY=56&amp;animation=fadeIn" width="100%" alt="Nguyen Minh Quan · Homelab · Luật Việt Nam · Q Kit" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Be+Vietnam+Pro&amp;weight=600&amp;size=22&amp;pause=1200&amp;color=6B46C1&amp;center=true&amp;vCenter=true&amp;width=640&amp;lines=Q+Home+%E2%80%94+homelab+t%E1%BB%B1+d%E1%BB%B1ng+t%E1%BA%A1i+nh%C3%A0;Lu%E1%BA%ADt+Vi%E1%BB%87t+Nam+%E2%80%94+18.206+v%C4%83n+b%E1%BA%A3n%2C+t%C3%ACm+t%E1%BB%9Bi+t%E1%BB%ABng+%C4%91i%E1%BB%81u;Q+Task+%E2%80%94+vi%E1%BB%87c+l%E1%BB%9Bn+c%C3%B9ng+lo%2C+vi%E1%BB%87c+nh%E1%BB%8F+kh%C3%B4ng+s%C3%B3t;Q+Kit+%E2%80%94+48+skill+cho+Claude+Code" alt="Q Home, Luật Việt Nam, Q Task, Q Kit" />
+<img src="https://readme-typing-svg.demolab.com?font=Be+Vietnam+Pro&amp;weight=600&amp;size=22&amp;pause=1200&amp;color=6B46C1&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Q+Home+%E2%80%94+homelab+t%E1%BB%B1+d%E1%BB%B1ng+t%E1%BA%A1i+nh%C3%A0;Lu%E1%BA%ADt+Vi%E1%BB%87t+Nam+%E2%80%94+tra+18.206+v%C4%83n+b%E1%BA%A3n;Q+Task+%E2%80%94+vi%E1%BB%87c+l%E1%BB%9Bn+c%C3%B9ng+lo%2C+vi%E1%BB%87c+nh%E1%BB%8F+kh%C3%B4ng+s%C3%B3t;Q+Kit+%E2%80%94+48+skill+cho+Claude+Code" alt="Q Home, Luật Việt Nam, Q Task, Q Kit" />
 
 Tự dựng homelab, viết công cụ cho Claude Code và web tra cứu cho người Việt
 
