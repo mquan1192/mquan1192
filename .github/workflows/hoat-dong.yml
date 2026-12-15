@@ -1,0 +1,49 @@
+name: Vẽ hình hoạt động (lịch 3D, Pac-Man)
+
+on:
+  schedule:
+    - cron: "0 17 * * *" # 00:00 giờ Việt Nam
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hoat-dong
+  cancel-in-progress: false
+
+jobs:
+  lich-3d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Commit và push hình 3D
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add profile-3d-contrib
+          if git commit -m "Cập nhật lịch đóng góp 3D"; then
+            git pull --rebase
+            git push
+          fi
+
+  pacman:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: abozanona/pacman-contribution-graph@v5.0.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: pacman
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: Cập nhật hình Pac-Man
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

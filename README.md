@@ -1,8 +1,10 @@
 <div align="center">
 
-# Xin chào, mình là Quân 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f766e,50:6b46c1,100:b91c1c&amp;height=190&amp;section=header&amp;text=Nguyen%20Minh%20Quan&amp;fontSize=44&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Homelab%20%C2%B7%20Lu%E1%BA%ADt%20Vi%E1%BB%87t%20Nam%20%C2%B7%20Q%20Kit&amp;descSize=18&amp;descAlignY=56&amp;animation=fadeIn" width="100%" alt="Nguyen Minh Quan · Homelab · Luật Việt Nam · Q Kit" />
 
-**NGUYEN MINH QUAN** · tự dựng homelab, viết công cụ cho Claude Code và web tra cứu cho người Việt
+<img src="https://readme-typing-svg.demolab.com?font=Be+Vietnam+Pro&amp;weight=600&amp;size=22&amp;pause=1200&amp;color=6B46C1&amp;center=true&amp;vCenter=true&amp;width=640&amp;lines=Q+Home+%E2%80%94+homelab+t%E1%BB%B1+d%E1%BB%B1ng+t%E1%BA%A1i+nh%C3%A0;Lu%E1%BA%ADt+Vi%E1%BB%87t+Nam+%E2%80%94+18.206+v%C4%83n+b%E1%BA%A3n%2C+t%C3%ACm+t%E1%BB%9Bi+t%E1%BB%ABng+%C4%91i%E1%BB%81u;Q+Task+%E2%80%94+vi%E1%BB%87c+l%E1%BB%9Bn+c%C3%B9ng+lo%2C+vi%E1%BB%87c+nh%E1%BB%8F+kh%C3%B4ng+s%C3%B3t;Q+Kit+%E2%80%94+48+skill+cho+Claude+Code" alt="Q Home, Luật Việt Nam, Q Task, Q Kit" />
+
+Tự dựng homelab, viết công cụ cho Claude Code và web tra cứu cho người Việt
 
 [![Luật Việt Nam](https://img.shields.io/badge/Luật_Việt_Nam-qhome.cloud%2Fluat-b91c1c?style=for-the-badge)](https://qhome.cloud/luat/)
 [![Q Kit](https://img.shields.io/badge/Q_Kit-Claude_Code_skills-6b46c1?style=for-the-badge)](https://github.com/mquan1192/ai-skills)
@@ -73,9 +75,12 @@
   <img src="https://streak-stats.demolab.com/?user=mquan1192&locale=vi&hide_border=true&theme=transparent" height="165" alt="Chuỗi ngày đóng góp" />
 </p>
 
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Lịch đóng góp 3D" />
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mquan1192/mquan1192/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/mquan1192/mquan1192/output/snake.svg" alt="Rắn ăn lịch đóng góp" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mquan1192/mquan1192/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mquan1192/mquan1192/output/pacman-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/mquan1192/mquan1192/output/pacman-contribution-graph.svg" alt="Pac-Man ăn lịch đóng góp" />
 </picture>
 
 ## 📫 Liên hệ
