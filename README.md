@@ -90,6 +90,6 @@ Lịch âm, Tử Vi và phong thủy, viết bằng Python.
 
 ## 📫 Liên hệ
 
-<a href="mailto:mquan1192@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://github.com/mquan1192"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a> <a href="https://qhome.cloud/"><img src="https://img.shields.io/badge/Website_qhome.cloud-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Website qhome.cloud" /></a> <a href="https://qhome.cloud/luat/"><img src="https://img.shields.io/badge/Luật_Việt_Nam-b91c1c?style=flat-square&logo=googlechrome&logoColor=white" alt="Luật Việt Nam" /></a>
+<a href="mailto:mquan1192@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://github.com/mquan1192"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> <a href="https://qhome.cloud/"><img src="https://img.shields.io/badge/Website_qhome.cloud-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Website qhome.cloud" /></a> <a href="https://qhome.cloud/luat/"><img src="https://img.shields.io/badge/Luật_Việt_Nam-b91c1c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Luật Việt Nam" /></a>
 
 Có góp ý về Luật Việt Nam hay Q Kit, mở issue ngay trong repo đó.
