@@ -75,8 +75,6 @@ Tự dựng homelab, viết công cụ cho Claude Code và web tra cứu cho ng�
   <img src="https://streak-stats.demolab.com/?user=mquan1192&locale=vi&hide_border=true&theme=transparent" height="165" alt="Chuỗi ngày đóng góp" />
 </p>
 
-<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Lịch đóng góp 3D" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mquan1192/mquan1192/output/pacman-contribution-graph-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mquan1192/mquan1192/output/pacman-contribution-graph.svg" />
