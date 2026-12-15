@@ -15,8 +15,8 @@
 |---|---|
 | ⚖️ **[Luật Việt Nam](https://github.com/mquan1192/luat-Vietnam)** | Web tra cứu luật Việt Nam: 18.206 văn bản, tìm theo điều, lọc theo lĩnh vực và hiệu lực. Chạy tại [qhome.cloud/luat](https://qhome.cloud/luat/) |
 | 🧰 **[Q Kit](https://github.com/mquan1192/ai-skills)** | 11 gói skill cho Claude Code: tra tri thức dự án, sửa code theo card, viết và dịch Việt – Anh – Nhật, thiết kế, soát |
-| 🏠 **QHome** | Homelab tại nhà: Proxmox, MikroTik, Cloudflare Tunnel; tự chạy trang nhà, quản lý công việc, ảnh, nhạc, mật khẩu |
-| ☯️ **Khảo Huyền Kinh** | Lịch âm, Tử Vi, phong thủy bằng Python. Chạy tại [qhome.cloud/khk](https://qhome.cloud/khk/) |
+| 🏠 **Q Home** | Homelab tại nhà: Proxmox, MikroTik, Cloudflare Tunnel; tự chạy trang nhà, quản lý công việc, ảnh, nhạc, mật khẩu |
+| ☯️ **Khảo Huyền** | Lịch âm, Tử Vi, phong thủy bằng Python. Chạy tại [qhome.cloud/khk](https://qhome.cloud/khk/) |
 
 ## 🛠️ Công cụ
 
@@ -27,3 +27,4 @@
 ## 📫 Liên hệ
 
 Mở issue trong repo liên quan, hoặc ghé [qhome.cloud](https://qhome.cloud/).
+mquan1192@gmail.com
