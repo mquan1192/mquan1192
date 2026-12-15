@@ -9,19 +9,30 @@
 
 </div>
 
-## 🚀 Đang làm
+## 🚀 Dự án
 
-| Dự án | Là gì |
-|---|---|
-| ⚖️ **[Luật Việt Nam](https://github.com/mquan1192/luat-Vietnam)** | Web tra cứu luật Việt Nam: 18.206 văn bản, tìm theo điều, lọc theo lĩnh vực và hiệu lực. Chạy tại [qhome.cloud/luat](https://qhome.cloud/luat/) |
-| 🧰 **[Q Kit](https://github.com/mquan1192/ai-skills)** | 11 gói skill cho Claude Code: tra tri thức dự án, sửa code theo card, viết và dịch Việt – Anh – Nhật, thiết kế, soát |
-| 🏠 **Q Home** | Homelab tại nhà: Proxmox, MikroTik, Cloudflare Tunnel; tự chạy trang nhà, quản lý công việc, ảnh, nhạc, mật khẩu |
-| ☯️ **Khảo Huyền** | Lịch âm, Tử Vi, phong thủy bằng Python. Chạy tại [qhome.cloud/khk](https://qhome.cloud/khk/) |
+| Dự án | Tóm tắt | Điểm hay |
+|---|---|---|
+| ⚖️ **[Luật Việt Nam](https://github.com/mquan1192/luat-Vietnam)** · [mở web](https://qhome.cloud/luat/) | Web tra cứu luật Việt Nam, viết bằng Rust | 18.206 văn bản · tìm theo điều, lọc theo lĩnh vực, năm, hiệu lực · sơ đồ văn bản, văn bản liên quan · Sổ ghi xuất Markdown hoặc prompt cho AI |
+| ✅ **Q Task** · [wd.qhome.cloud](https://wd.qhome.cloud/) | Quản lý công việc cho gia đình và nhóm nhỏ | Việc, nhà cung cấp, thanh toán trên một chỗ · nhập việc từ mẫu AI, nhập JSON, có hoàn tác · thao tác hàng loạt · bình luận, thông báo · đăng nhập Google · phân quyền Owner, Editor, Viewer |
+| 📈 **Q Stock** · [mở web](https://qhome.cloud/chung-khoan/) (cần mã) | Bảng theo dõi chứng khoán | Báo cáo phân tích mỗi phiên · biểu đồ từng mã · giao diện kính trên điện thoại và máy tính |
+| 🏢 **Q Platform** | Nền tảng vận hành kinh doanh cho Việt Nam | Báo giá, đơn hàng, thanh toán, đặt cọc · POS cho quán cà phê và bán lẻ · đang nghiên cứu và thiết kế kiến trúc |
+| 🧰 **[Q Kit](https://github.com/mquan1192/ai-skills)** | Bộ skill cho Claude Code, mã nguồn mở | 11 gói, 48 skill · tra tri thức dự án, sửa code theo card, viết và dịch Việt – Anh – Nhật, vẽ sơ đồ, soát code |
+| ☯️ **Khảo Huyền** · [mở web](https://qhome.cloud/khk/) | Lịch âm, Tử Vi, phong thủy | Lá số Tử Vi, Bát Tự, Mai Hoa · Thước Lỗ Ban, Huyền Không · văn khấn, từ điển thuật ngữ · giao diện sáng / tối |
+| 🏠 **Q Home** · [qhome.cloud](https://qhome.cloud/) | Homelab tự dựng tại nhà | Trang nhà gom mọi app · tự chạy ảnh, nhạc, phim, mật khẩu, lưu trữ · ra Internet qua Cloudflare Tunnel |
 
 ## 🛠️ Công cụ
 
+**Ngôn ngữ**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,js,java,nodejs,react,nextjs,postgres,docker,linux,nginx,cloudflare,git,github&perline=14" alt="Python, TypeScript, JavaScript, Java, Node.js, React, Next.js, PostgreSQL, Docker, Linux, Nginx, Cloudflare, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,rust,go,java,cs,html,css,astro,postgres,bash,powershell,md&perline=14" alt="Python, TypeScript, JavaScript, Rust, Go, Java, C#, HTML, CSS, Astro, PostgreSQL (PL/pgSQL), Bash, PowerShell, Markdown" />
+</p>
+
+**Framework và hạ tầng**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,prisma,tailwind,sqlite,docker,nginx,linux,cloudflare,git,github&perline=14" alt="Next.js, React, Node.js, Prisma, Tailwind CSS, SQLite, Docker, Nginx, Linux, Cloudflare, Git, GitHub" />
 </p>
 
 ## 📫 Liên hệ
