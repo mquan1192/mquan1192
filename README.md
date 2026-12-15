@@ -70,7 +70,6 @@
 ## 📊 Hoạt động
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mquan1192&show_icons=true&locale=vi&hide_border=true&theme=transparent" height="165" alt="Thống kê GitHub" />
   <img src="https://streak-stats.demolab.com/?user=mquan1192&locale=vi&hide_border=true&theme=transparent" height="165" alt="Chuỗi ngày đóng góp" />
 </p>
 
