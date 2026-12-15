@@ -15,7 +15,7 @@
 <tr><th>Dự án</th><th>Mô tả và tính năng chính</th></tr>
 <tr>
 <td width="180" valign="top"><b>🏠 Q Home</b><br><a href="https://qhome.cloud/">qhome.cloud</a><br><br><img src="assets/thumb-qhome.jpg" width="170" alt="Màn hình 🏠 Q Home"></td>
-<td valign="top">Homelab tự dựng tại nhà, nơi chạy mọi dự án bên dưới.<ul><li><b>Trang nhà</b> gom mọi app, kèm lịch âm, dự báo mưa, giá vàng, tỷ giá, thị trường</li><li><b>Tự chạy dịch vụ riêng:</b> ảnh (Immich), nhạc (Navidrome), phim (Jellyfin), mật khẩu (Vaultwarden), lưu trữ file (SFTPGo)</li><li><b>Mạng chia 4 vùng</b> cho hạ tầng, gia đình, IoT và khách; VPN WireGuard; chặn quảng cáo bằng AdGuard</li><li><b>Ra Internet qua Cloudflare Tunnel</b>, không mở cổng web nào vào nhà</li><li><b>Sao lưu tự động</b> các máy ảo ra ổ USB riêng hai lần mỗi tuần</li></ul></td>
+<td valign="top">Homelab tự dựng tại nhà, nơi chạy mọi dự án bên dưới.</td>
 </tr>
 <tr>
 <td width="180" valign="top"><b>⚖️ Luật Việt Nam</b><br><a href="https://qhome.cloud/luat/">mở web</a> · <a href="https://github.com/mquan1192/luat-Vietnam">repo</a><br><br><img src="assets/thumb-luat.jpg" width="170" alt="Màn hình ⚖️ Luật Việt Nam"></td>
