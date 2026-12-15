@@ -29,11 +29,11 @@ Tự dựng homelab, viết công cụ cho Claude Code và web tra cứu cho ng�
 </tr>
 <tr>
 <td width="180" valign="top"><b>📈 Q Stock</b><br><a href="https://qhome.cloud/chung-khoan/">mở web</a> (cần mã)</td>
-<td valign="top">Bảng theo dõi chứng khoán cá nhân.<ul><li><b>Báo cáo phân tích sau mỗi phiên</b> cho từng mã theo dõi</li><li><b>Biểu đồ</b> từng mã, xem tốt trên điện thoại</li><li>Dữ liệu khóa bằng mã riêng</li></ul></td>
+<td valign="top">Hệ thống AI dự báo chứng khoán: dự báo vùng giá 10 phiên tiếp theo, đánh giá xu hướng, cơ hội và rủi ro.<ul><li><b>AI học máy đa mô hình:</b> HAR-X, Ridge Regression, Quantile Regression</li><li><b>Phân tích</b> giá, khối lượng, biến động thị trường và nhóm ngành</li><li><b>Huấn luyện và kiểm chứng</b> trên 108 mã cổ phiếu với 8 năm dữ liệu (2018–2026)</li><li><b>76 quy tắc</b> từ tri thức tác giả và <b>98 tín hiệu kỹ thuật</b></li><li>Báo cáo sau mỗi phiên, biểu đồ từng mã, khóa bằng mã riêng</li></ul></td>
 </tr>
 <tr>
 <td width="180" valign="top"><b>🏢 Q Platform</b><br><i>Private</i></td>
-<td valign="top">Nền tảng vận hành kinh doanh theo module, làm cho thị trường Việt Nam.<ul><li><b>Bán hàng:</b> báo giá, đơn hàng, thanh toán, đặt cọc, hoàn tiền</li><li><b>POS</b> cho quán cà phê và cửa hàng bán lẻ</li><li>Đang ở giai đoạn nghiên cứu thị trường và thiết kế kiến trúc</li></ul></td>
+<td valign="top">Nền tảng vận hành kinh doanh theo module, làm cho thị trường Việt Nam.<ul><li><b>Bán hàng:</b> báo giá, đơn hàng, thanh toán, đặt cọc, hoàn tiền</li><li><b>POS</b> cho quán cà phê và cửa hàng bán lẻ</li></ul></td>
 </tr>
 <tr>
 <td width="180" valign="top"><b>🧰 Q Kit</b><br><a href="https://github.com/mquan1192/ai-skills">repo</a></td>
@@ -41,7 +41,7 @@ Tự dựng homelab, viết công cụ cho Claude Code và web tra cứu cho ng�
 </tr>
 <tr>
 <td width="180" valign="top"><b>☯️ Khảo Huyền</b><br><a href="https://qhome.cloud/khk/">mở web</a><br><br><img src="assets/thumb-khk.jpg" width="170" alt="Màn hình ☯️ Khảo Huyền"></td>
-<td valign="top">Lịch âm, Tử Vi và phong thủy, viết bằng Python.<ul><li><b>Lá số Tử Vi, Bát Tự</b>, và <b>Mai Hoa</b> để hỏi một việc</li><li><b>Lịch:</b> âm lịch, can chi, giờ hoàng đạo từng ngày; chọn ngày cho cưới hỏi, làm nhà</li><li><b>Phong thủy:</b> Thước Lỗ Ban, Huyền Không</li><li><b>Văn khấn</b> và <b>từ điển thuật ngữ</b> hơn 500 mục, chạm vào chữ là ra nghĩa</li></ul></td>
+<td valign="top">Lịch âm, Tử Vi và phong thủy, viết bằng Python, mỗi phép tính đều dựa trên cổ thư.<ul><li><b>Đã đọc 102 bộ cổ thư</b> (80 bộ đọc hết), hơn <b>6,2 triệu chữ Hán</b></li><li><b>62.381 câu trích nguyên văn</b>, 99,8% khớp từng chữ với bản gốc; 45 điểm tính đã đối chiếu nhiều sách</li><li><b>Lá số Tử Vi, Bát Tự</b>, và <b>Mai Hoa</b> để hỏi một việc</li><li><b>Lịch:</b> âm lịch, can chi, giờ hoàng đạo từng ngày; chọn ngày cho cưới hỏi, làm nhà</li><li><b>Phong thủy:</b> Thước Lỗ Ban, Huyền Không</li><li><b>Văn khấn</b> và <b>từ điển thuật ngữ</b> hơn 500 mục, chạm vào chữ là ra nghĩa</li></ul></td>
 </tr>
 </table>
 
