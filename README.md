@@ -13,13 +13,6 @@ Tự dựng homelab, viết công cụ cho Claude Code và web tra cứu cho ng�
 [![Q Task](https://img.shields.io/badge/Q_Task-wd.qhome.cloud-15803d?style=flat-square)](https://wd.qhome.cloud/)
 [![Q Stock](https://img.shields.io/badge/Q_Stock-cần_mã-0e7490?style=flat-square)](https://qhome.cloud/chung-khoan/)
 
-**🏠 Tự host** &nbsp;
-[![Mật khẩu](https://img.shields.io/badge/Mật_khẩu-Vaultwarden-175DDC?style=flat-square&logo=vaultwarden&logoColor=white)](https://luupass.qhome.cloud/)
-[![Lưu trữ](https://img.shields.io/badge/Lưu_trữ-SFTPGo-c2410c?style=flat-square)](https://luutru.qhome.cloud/)
-[![Ảnh](https://img.shields.io/badge/Ảnh-Immich-4250AF?style=flat-square&logo=immich&logoColor=white)](https://photo.qhome.cloud/)
-[![Nhạc](https://img.shields.io/badge/Nhạc-Navidrome-0084FF?style=flat-square)](https://nhac.qhome.cloud/)
-[![Phim](https://img.shields.io/badge/Phim-Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white)](https://media.qhome.cloud/)
-
 **📦 Mã nguồn** &nbsp;
 [![luat-Vietnam](https://img.shields.io/badge/luat--Vietnam-Rust-b91c1c?style=flat-square&logo=github)](https://github.com/mquan1192/luat-Vietnam)
 [![khao-huyen-kinh](https://img.shields.io/badge/khao--huyen--kinh-Python-b8892b?style=flat-square&logo=github)](https://github.com/mquan1192/khao-huyen-kinh)
