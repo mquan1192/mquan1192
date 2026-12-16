@@ -21,7 +21,7 @@ Tự dựng homelab, viết công cụ cho Claude Code và web tra cứu cho ng�
 </tr>
 <tr>
 <td width="180" valign="top"><b>⚖️ Luật Việt Nam</b><br><a href="https://qhome.cloud/luat/">mở web</a> · <a href="https://github.com/mquan1192/luat-Vietnam">repo</a><br><br><img src="assets/thumb-luat.jpg" width="170" alt="Màn hình ⚖️ Luật Việt Nam"></td>
-<td valign="top">Web tra cứu văn bản pháp luật Việt Nam, viết bằng Rust.<ul><li><b>18.206 văn bản:</b> Luật, Nghị định, Nghị quyết, Chỉ thị, Thông tư, Quyết định</li><li><b>Tìm tới từng điều</b>, gom theo văn bản, ưu tiên luật trước</li><li><b>Lọc</b> theo loại văn bản, năm, lĩnh vực và tình trạng hiệu lực</li><li><b>Sơ đồ văn bản</b> và danh sách văn bản liên quan</li><li><b>Sổ ghi:</b> gom các điều cần dùng, xuất Markdown hoặc thành prompt cho AI</li><li>Văn bản rất dài vẫn mở trong khoảng 1 giây</li></ul></td>
+<td valign="top">Web tra cứu văn bản pháp luật Việt Nam, viết bằng Rust.<ul><li><b>18.206 văn bản:</b> Luật, Nghị định, Nghị quyết, Chỉ thị, Thông tư, Quyết định</li><li><b>Tìm tới từng điều</b>, gom theo văn bản, hiểu cách nói đời thường, gợi ý ngay khi gõ</li><li><b>Lọc</b> theo loại văn bản, năm, lĩnh vực và tình trạng hiệu lực</li><li><b>Tra theo tình huống</b> và dòng thời gian văn bản theo năm</li><li><b>Trang văn bản:</b> thẻ Đọc nhanh, ô Tìm trong văn bản này, văn bản liên quan</li><li><b>Sổ ghi:</b> gom các điều cần dùng, xuất Markdown hoặc thành prompt cho AI</li><li>Văn bản rất dài vẫn mở trong khoảng 1 giây</li></ul></td>
 </tr>
 <tr>
 <td width="180" valign="top"><b>✅ Q Task</b><br><a href="https://wd.qhome.cloud/">wd.qhome.cloud</a><br><br><img src="assets/thumb-qtask.jpg" width="170" alt="Màn hình ✅ Q Task"></td>
