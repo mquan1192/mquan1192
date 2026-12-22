@@ -22,81 +22,63 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 
 </div>
 
-## 🏠 QHome: trang chủ của cả nhà
-
-[qhome.cloud](https://qhome.cloud/) · [repo qdash](https://github.com/mquan1192/qdash) · Rust · Apache 2.0
-
-Một trang để cả nhà xem giờ, lịch âm, thời tiết, tỷ giá, giá vàng, tin tức và mở mọi ứng dụng. Bản mới viết lại bằng Rust, đóng gói thành một file chạy, có tiếng Việt và tiếng Anh. Các dịch vụ (mật khẩu, tệp, ảnh, nhạc, phim và những web bên dưới) tự host trên máy chủ ở nhà.
-
-<p align="center">
-  <img src="assets/qdash-demo.webp" width="24%" alt="Ảnh động: mở trang QHome trên điện thoại rồi vuốt xuống" />
-  <img src="assets/qdash-sang.webp" width="36%" alt="QHome giao diện sáng" />
-  <img src="assets/qdash-toi.webp" width="36%" alt="QHome giao diện tối" />
-</p>
-
-- Máy chủ dựng sẵn HTML, tác vụ nền lấy dữ liệu nên người xem không phải chờ nguồn ngoài.
-- File chạy 9,2 MB, RAM khoảng 10 MB (máy CI, bản 1.1.2).
-- Âm lịch tự viết từ công thức thiên văn của Jean Meeus.
-- Hiệu ứng chỉ chạy khi có việc: đứng yên 10 giây thì không vẽ khung hình nào.
-
-## ⚖️ QLaw: tra cứu pháp luật Việt Nam
-
-[qlaw.qhome.cloud](https://qlaw.qhome.cloud/) · [repo](https://github.com/mquan1192/luat-Vietnam) · Rust · Apache 2.0
-
-Công khai, không cần đăng nhập. Gõ có dấu hay không dấu, viết tắt hoặc nói kiểu đời thường đều tìm được, và mở thẳng tới điều, khoản cần đọc. Mỗi văn bản có Phiếu nguồn để đối chiếu bản gốc. Bản v0.1.10 có **27.568 văn bản, 383.903 điều**, dữ liệu đến 20/12/2026.
-
-<p align="center">
-  <img src="assets/qlaw-demo.webp" width="24%" alt="Ảnh động: hỏi nghỉ thai sản được mấy tháng, AI chọn 3 điều, mở tới đúng điều" />
-  <img src="assets/qlaw-trang-chu.webp" width="36%" alt="QLaw: trang tổng quan" />
-  <img src="assets/qlaw-tim-kiem.webp" width="36%" alt="QLaw: kết quả tìm kiếm" />
-</p>
-
-| Kỹ thuật | Kết quả đo được (bộ câu mẫu, máy thử 4 nhân) |
-|---|---|
-| So nghĩa câu hỏi với từng điều bằng mô hình nhỏ chạy CPU, trộn với tìm theo từ | Văn bản đúng nằm trong 3 kết quả đầu ở 99/115 câu; chỉ tìm theo từ thì 80/115 |
-| Khôi phục dấu theo thống kê cặp âm tiết của chính kho | Điều đúng trong 3 điều đầu ở 58/111 câu không dấu; không thêm dấu thì 7/111 |
-| Mô hình lớn đọc khoảng 30 điều rồi chọn 3, máy đông thì dùng mô hình nhỏ | Có điều đúng ở 87/115 câu; chỉ dùng mô hình nhỏ thì 73/115 |
-
-## ☯️ QMystic: Khảo Huyền Kinh
-
-[qmystic.qhome.cloud](https://qmystic.qhome.cloud/) · [repo](https://github.com/mquan1192/khao-huyen-kinh) · Rust · Apache 2.0
-
-Tử Vi, Bát Tự, lịch âm, chọn ngày cho 93 việc, phong thủy và văn khấn cho người Việt. Mỗi phép tính lấy từ nguyên văn cổ thư và ghi rõ sách nào, quyển nào.
-
-<p align="center">
-  <img src="assets/qmystic-demo.webp" width="24%" alt="Ảnh động: lập lá số Tử Vi rồi chạm cung Mệnh" />
-  <img src="assets/qmystic-la-so.webp" width="36%" alt="QMystic: lá số Tử Vi" />
-  <img src="assets/qmystic-phong-thuy.webp" width="36%" alt="QMystic: phong thủy, la bàn 24 sơn" />
-</p>
-
-- Đã đọc **125/161 bộ cổ thư** (89 bộ đọc hết).
-- **62.381 câu trích nguyên văn**, 99,83% khớp từng chữ với bản gốc (chưa tính 34 bộ đọc tay).
-- 61 điểm tính đã đối chiếu nhiều sách; chỗ sách chép khác nhau thì theo đa số, lệch nhiều thì ghi lý do.
-- Viết lại từ Python sang Rust, so từng ca với bản cũ: một lá số Tử Vi từ 92,3 ms xuống 3,1 ms.
-
-## 🩺 QHealth: sổ tay sức khỏe gia đình
-
-[qhealth.qhome.cloud](https://qhealth.qhome.cloud/) · tiếng Việt, Anh, Nhật
-
-Ăn gì, uống gì, khám gì ở mỗi độ tuổi; chất dinh dưỡng, thực phẩm, thuốc và thực phẩm chức năng. Nội dung ghi nguồn từ Bộ Y tế, Viện Dinh dưỡng và WHO.
-
-<p align="center">
-  <img src="assets/qhealth-1.jpg" width="49%" alt="QHealth: trang chủ giao diện sáng" />
-  <img src="assets/qhealth-2.jpg" width="49%" alt="QHealth: trang chủ giao diện tối" />
-</p>
-
-## 📈 Q Stock: dự báo chứng khoán
-
-[qstock.qhome.cloud](https://qstock.qhome.cloud/) · cần mã
-
-Dự báo khoảng giá đóng cửa 10 phiên tới của VN-Index và 6 mã cổ phiếu, mô hình học máy chạy ở nhà.
-
-## ✅ Q Task và 🏢 Q Platform
+## 🚀 Dự án
 
 <table>
 <tr><th width="190">Dự án</th><th>Mô tả, tính năng và ảnh chụp</th></tr>
 
 <tr>
+<td valign="top"><b>🏠 QHome</b><br><a href="https://qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/qdash">repo</a><br><sub>Rust · Apache 2.0</sub></td>
+<td valign="top">Một trang để cả nhà xem giờ, lịch âm, thời tiết, tỷ giá, giá vàng, tin tức và mở mọi ứng dụng. Các dịch vụ (mật khẩu, tệp, ảnh, nhạc, phim và những web bên dưới) tự host trên máy chủ ở nhà.<ul>
+<li>Viết lại bằng Rust, một file chạy 9,2 MB, RAM khoảng 10 MB (máy CI, bản 1.1.2)</li>
+<li>Máy chủ dựng sẵn HTML, người xem không phải chờ nguồn ngoài</li>
+<li>Âm lịch tự viết từ công thức thiên văn của Jean Meeus</li>
+<li>Tiếng Việt và tiếng Anh, giao diện sáng và tối</li>
+</ul>
+<img src="assets/qdash-sang.webp" width="49%" alt="QHome giao diện sáng"> <img src="assets/qdash-toi.webp" width="49%" alt="QHome giao diện tối"></td>
+</tr>
+
+<tr>
+<td valign="top"><b>⚖️ QLaw</b><br><a href="https://qlaw.qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/luat-Vietnam">repo</a><br><sub>Rust · Apache 2.0</sub></td>
+<td valign="top">Tra cứu văn bản pháp luật Việt Nam, công khai, không cần đăng nhập.<ul>
+<li>Bản v0.1.10: <b>27.568 văn bản, 383.903 điều</b>, dữ liệu đến 20/12/2026</li>
+<li>Gõ có dấu hay không dấu, viết tắt, nói kiểu đời thường; mở thẳng tới điều, khoản</li>
+<li>So nghĩa bằng mô hình nhỏ chạy CPU: văn bản đúng nằm trong 3 kết quả đầu ở 99/115 câu mẫu (chỉ tìm theo từ: 80/115)</li>
+<li>Mô hình lớn chọn 3 điều hợp nhất: có điều đúng ở 87/115 câu</li>
+<li>Mỗi văn bản có Phiếu nguồn để đối chiếu bản gốc</li>
+</ul>
+<img src="assets/qlaw-trang-chu.webp" width="32%" alt="QLaw: trang chủ"> <img src="assets/qlaw-tim-kiem.webp" width="32%" alt="QLaw: kết quả tìm kiếm"> <img src="assets/qlaw-van-ban.webp" width="32%" alt="QLaw: trang văn bản"></td>
+</tr>
+
+<tr>
+<td valign="top"><b>☯️ QMystic</b><br><a href="https://qmystic.qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/khao-huyen-kinh">repo</a><br><sub>Khảo Huyền Kinh · Rust · Apache 2.0</sub></td>
+<td valign="top">Lịch âm, Tử Vi, Bát Tự, chọn ngày, phong thủy và văn khấn cho người Việt. Mỗi phép tính lấy từ nguyên văn cổ thư, ghi rõ sách nào, quyển nào.<ul>
+<li><b>Đã đọc 125/161 bộ cổ thư</b> (89 bộ đọc hết)</li>
+<li><b>62.381 câu trích nguyên văn</b>, 99,83% khớp từng chữ (chưa tính 34 bộ đọc tay); 61 điểm tính đã đối chiếu nhiều sách</li>
+<li>Chọn ngày cho 93 việc; la bàn 24 sơn, Bát Trạch, Huyền Không, Thước Lỗ Ban</li>
+<li>Viết lại từ Python sang Rust: một lá số Tử Vi từ 92,3 ms xuống 3,1 ms</li>
+</ul>
+<img src="assets/qmystic-trang-chu.webp" width="32%" alt="QMystic: trang chủ"> <img src="assets/qmystic-la-so.webp" width="32%" alt="QMystic: lá số Tử Vi"> <img src="assets/qmystic-phong-thuy.webp" width="32%" alt="QMystic: phong thủy"></td>
+</tr>
+
+<tr>
+<td valign="top"><b>🩺 QHealth</b><br><a href="https://qhealth.qhome.cloud/">mở web</a><br><sub>Việt · Anh · Nhật</sub></td>
+<td valign="top">Sổ tay sức khỏe gia đình: ăn gì, uống gì, khám gì ở mỗi độ tuổi.<ul>
+<li>Chất dinh dưỡng, thực phẩm, thuốc và thực phẩm chức năng</li>
+<li>Ghi nguồn từ Bộ Y tế, Viện Dinh dưỡng và WHO</li>
+</ul>
+<img src="assets/qhealth-1.jpg" width="49%" alt="QHealth giao diện sáng"> <img src="assets/qhealth-2.jpg" width="49%" alt="QHealth giao diện tối"></td>
+</tr>
+
+<tr>
+<td valign="top"><b>📈 Q Stock</b><br><a href="https://qstock.qhome.cloud/">mở web</a><br><sub>cần mã</sub></td>
+<td valign="top">Dự báo khoảng giá đóng cửa 10 phiên tới.<ul>
+<li>VN-Index và 6 mã cổ phiếu</li>
+<li>Mô hình học máy chạy trên máy ở nhà</li>
+</ul>
+<img src="assets/ck-1.jpg" width="49%" alt="Q Stock: báo cáo trước phiên"> <img src="assets/ck-2.jpg" width="49%" alt="Q Stock: biểu đồ giá và vùng dự báo"></td>
+</tr>
+
 <td valign="top"><b>✅ Q Task</b><br><a href="https://wd.qhome.cloud/">wd.qhome.cloud</a><br><sub>Next.js · PostgreSQL</sub></td>
 <td valign="top">Không gian riêng của gia đình: sự kiện, công việc, ngân sách và tài liệu.<ul>
 <li><b>Việc, nhà cung cấp, thanh toán</b> quản lý chung một chỗ; thao tác hàng loạt</li>
@@ -117,19 +99,18 @@ Dự báo khoảng giá đóng cửa 10 phiên tới của VN-Index và 6 mã c�
 </ul>
 <img src="assets/qp-1.jpg" width="32%" alt="Q Platform: trang công khai, chế độ sáng"> <img src="assets/qp-3.jpg" width="32%" alt="Q Platform: trang công khai, chế độ tối"> <img src="assets/qp-2.jpg" width="32%" alt="Q Platform: dashboard quản trị"></td>
 </tr>
+
+<tr>
+<td valign="top"><b>🧰 Q Kit</b><br><a href="https://github.com/mquan1192/ai-skills">repo</a><br><sub>Rust · Apache 2.0 · Windows, Linux</sub></td>
+<td valign="top">Bộ skill mã nguồn mở cho Claude Code: <b>13 gói, 66 skill</b>.<ul>
+<li>Tra tri thức dự án kèm nguồn, viết code, viết và dịch Việt – Anh – Nhật, vẽ sơ đồ, soát trước khi gửi</li>
+<li>Router viết bằng Rust nhắc đúng lệnh, khoảng 13,5 ms mỗi câu (một máy Linux)</li>
+<li>372 quy tắc code cho 12 ngôn ngữ, riêng Rust 93</li>
+<li>Bản dịch được máy so lại số, ngày, mã với bản gốc</li>
+</ul>
+<img src="assets/qkit-hero.jpg" width="98%" alt="Q Kit: lệnh mẫu và thẻ các gói"></td>
+</tr>
 </table>
-
-## 🧰 Q Kit: skill cho Claude Code
-
-[repo](https://github.com/mquan1192/ai-skills) · Rust · Apache 2.0 · Windows và Linux
-
-**13 gói, 66 skill** để tra tri thức dự án kèm nguồn, viết code, viết và dịch Việt – Anh – Nhật, vẽ sơ đồ, soát trước khi gửi.
-
-<p align="center"><img src="assets/qkit-hero.jpg" width="88%" alt="Q Kit: lệnh mẫu và thẻ các gói" /></p>
-
-- Một router viết bằng Rust nhắc đúng lệnh khi việc khớp skill, khoảng 13,5 ms mỗi câu nhắc (một máy Linux).
-- 372 quy tắc code cho 12 ngôn ngữ, riêng Rust 93, mỗi quy tắc có mã và nguồn.
-- Bản dịch được máy so lại số, ngày, mã với bản gốc.
 
 ## 🛠️ Công cụ
 
@@ -139,20 +120,24 @@ Dự báo khoảng giá đóng cửa 10 phiên tới của VN-Index và 6 mã c�
 **Giao diện web**<br>
 <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,astro,vite,tailwind&perline=15" height="34" alt="HTML, CSS, React, Next.js, Astro, Vite, Tailwind CSS" />
 <img src="https://img.shields.io/badge/TanStack_Router-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Router" /> <img src="https://img.shields.io/badge/Tiptap-1a1a1a?style=flat-square" alt="Tiptap" /> <img src="https://img.shields.io/badge/next--intl-000000?style=flat-square" alt="next-intl" /> <img src="https://img.shields.io/badge/Lucide-F56565?style=flat-square&logo=lucide&logoColor=white" alt="Lucide" /> <img src="https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
+<img src="https://img.shields.io/badge/Askama-7a4a1e?style=flat-square" alt="Askama" /> <img src="https://img.shields.io/badge/Brotli-444444?style=flat-square" alt="Brotli" /> <img src="https://img.shields.io/badge/Fluent_%28i18n%29-0060DF?style=flat-square" alt="Fluent (i18n)" />
 
 **Máy chủ và dữ liệu**<br>
 <img src="https://skillicons.dev/icons?i=nodejs,prisma,postgres,sqlite&perline=15" height="34" alt="Node.js, Prisma, PostgreSQL, SQLite" />
 <img src="https://img.shields.io/badge/Axum-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Axum" /> <img src="https://img.shields.io/badge/Tantivy_(tìm_kiếm)-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Tantivy" /> <img src="https://img.shields.io/badge/Tokio-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Tokio" /> <img src="https://img.shields.io/badge/Better_Auth-000000?style=flat-square" alt="Better Auth" /> <img src="https://img.shields.io/badge/Cerbos-2E3B4E?style=flat-square" alt="Cerbos" /> <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" /> <img src="https://img.shields.io/badge/sharp-99CC00?style=flat-square&logo=sharp&logoColor=white" alt="sharp" />
+<img src="https://img.shields.io/badge/Hyper-B7410E?style=flat-square&logo=rust&logoColor=white" alt="Hyper" /> <img src="https://img.shields.io/badge/rustls-B7410E?style=flat-square&logo=rust&logoColor=white" alt="rustls" /> <img src="https://img.shields.io/badge/SQLx-B7410E?style=flat-square&logo=rust&logoColor=white" alt="SQLx" /> <img src="https://img.shields.io/badge/SQLite_FTS5-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite FTS5" /> <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime" /> <img src="https://img.shields.io/badge/multilingual--e5-6b46c1?style=flat-square" alt="multilingual-e5" /> <img src="https://img.shields.io/badge/Argon2id-333333?style=flat-square" alt="Argon2id" /> <img src="https://img.shields.io/badge/age-333333?style=flat-square" alt="age" />
 
 **Hạ tầng và vận hành**<br>
 <img src="https://skillicons.dev/icons?i=linux,debian,docker,nginx,cloudflare,git,github,githubactions&perline=15" height="34" alt="Linux, Debian, Docker, Nginx, Cloudflare, Git, GitHub, GitHub Actions" />
 <img src="https://img.shields.io/badge/Proxmox_VE-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox VE" /> <img src="https://img.shields.io/badge/LXC-333333?style=flat-square&logo=linuxcontainers&logoColor=white" alt="LXC" /> <img src="https://img.shields.io/badge/ZFS-2A667F?style=flat-square&logo=openzfs&logoColor=white" alt="ZFS" /> <img src="https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white" alt="MikroTik" /> <img src="https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white" alt="WireGuard" /> <img src="https://img.shields.io/badge/AdGuard-68BC71?style=flat-square&logo=adguard&logoColor=white" alt="AdGuard" /> <img src="https://img.shields.io/badge/Nginx_Proxy_Manager-F15833?style=flat-square&logo=nginxproxymanager&logoColor=white" alt="Nginx Proxy Manager" /> <img src="https://img.shields.io/badge/Cloudflare_Tunnel-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Tunnel" /> <img src="https://img.shields.io/badge/systemd-201A26?style=flat-square&logo=systemd&logoColor=white" alt="systemd" />
+<img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white" alt="Caddy" /> <img src="https://img.shields.io/badge/Cloudflare_Access-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Access" /> <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare R2" /> <img src="https://img.shields.io/badge/minisign-333333?style=flat-square" alt="minisign" /> <img src="https://img.shields.io/badge/Artifact_Attestations-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="Artifact Attestations" /> <img src="https://img.shields.io/badge/cargo--deny-8a1c12?style=flat-square&logo=rust&logoColor=white" alt="cargo-deny" />
 
 **Dịch vụ tự host**<br>
 <img src="https://img.shields.io/badge/Vaultwarden-175DDC?style=flat-square&logo=vaultwarden&logoColor=white" alt="Vaultwarden" /> <img src="https://img.shields.io/badge/Immich-4250AF?style=flat-square&logo=immich&logoColor=white" alt="Immich" /> <img src="https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white" alt="Jellyfin" /> <img src="https://img.shields.io/badge/Navidrome-0084FF?style=flat-square" alt="Navidrome" /> <img src="https://img.shields.io/badge/SFTPGo-c2410c?style=flat-square" alt="SFTPGo" />
 
 **AI và kiểm thử**<br>
 <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" /> <img src="https://img.shields.io/badge/Codex-000000?style=flat-square&logo=openai&logoColor=white" alt="Codex" /> <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" /> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square" alt="Playwright" /> <img src="https://img.shields.io/badge/axe--core-663399?style=flat-square" alt="axe-core" /> <img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" alt="ESLint" />
+<img src="https://img.shields.io/badge/Clippy-8a1c12?style=flat-square&logo=rust&logoColor=white" alt="Clippy" /> <img src="https://img.shields.io/badge/Mermaid-FF3670?style=flat-square&logo=mermaid&logoColor=white" alt="Mermaid" /> <img src="https://img.shields.io/badge/draw.io-F08705?style=flat-square&logo=diagramsdotnet&logoColor=white" alt="draw.io" />
 
 ## 📊 Hoạt động
 
