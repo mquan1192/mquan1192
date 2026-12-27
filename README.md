@@ -8,10 +8,10 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 
 **🌐 Đang chạy** &nbsp;
 [![QHome](https://img.shields.io/badge/QHome-qhome.cloud-0f766e?style=flat-square)](https://qhome.cloud/)
-[![QLaw](https://img.shields.io/badge/QLaw-qlaw.qhome.cloud-b91c1c?style=flat-square)](https://qlaw.qhome.cloud/)
-[![QMystic](https://img.shields.io/badge/QMystic-qmystic.qhome.cloud-b8892b?style=flat-square)](https://qmystic.qhome.cloud/)
-[![QHealth](https://img.shields.io/badge/QHealth-qhealth.qhome.cloud-15803d?style=flat-square)](https://qhealth.qhome.cloud/)
-[![Q Stock](https://img.shields.io/badge/Q_Stock-cần_mã-0e7490?style=flat-square)](https://qstock.qhome.cloud/)
+[![QLaw](https://img.shields.io/badge/QLaw-law.qhome.cloud-b91c1c?style=flat-square)](https://law.qhome.cloud/)
+[![QMystic](https://img.shields.io/badge/QMystic-mystic.qhome.cloud-b8892b?style=flat-square)](https://mystic.qhome.cloud/)
+[![QHealth](https://img.shields.io/badge/QHealth-health.qhome.cloud-15803d?style=flat-square)](https://health.qhome.cloud/)
+[![Q Stock](https://img.shields.io/badge/Q_Stock-cần_mã-0e7490?style=flat-square)](https://stock.qhome.cloud/)
 [![Q Task](https://img.shields.io/badge/Q_Task-wd.qhome.cloud-4d7c0f?style=flat-square)](https://wd.qhome.cloud/)
 
 **📦 Mã nguồn mở** &nbsp;
@@ -39,7 +39,7 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 </tr>
 
 <tr>
-<td valign="top"><b>⚖️ QLaw</b><br><a href="https://qlaw.qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/luat-Vietnam">repo</a><br><sub>Rust · Apache 2.0</sub></td>
+<td valign="top"><b>⚖️ QLaw</b><br><a href="https://law.qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/luat-Vietnam">repo</a><br><sub>Rust · Apache 2.0</sub></td>
 <td valign="top">Tra cứu văn bản pháp luật Việt Nam, công khai, không cần đăng nhập.<ul>
 <li>Bản v0.1.10: <b>27.568 văn bản, 383.903 điều</b>, dữ liệu đến 20/12/2026</li>
 <li>Gõ có dấu hay không dấu, viết tắt, nói kiểu đời thường; mở thẳng tới điều, khoản</li>
@@ -51,7 +51,7 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 </tr>
 
 <tr>
-<td valign="top"><b>☯️ QMystic</b><br><a href="https://qmystic.qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/khao-huyen-kinh">repo</a><br><sub>Khảo Huyền Kinh · Rust · Apache 2.0</sub></td>
+<td valign="top"><b>☯️ QMystic</b><br><a href="https://mystic.qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/khao-huyen-kinh">repo</a><br><sub>Khảo Huyền Kinh · Rust · Apache 2.0</sub></td>
 <td valign="top">Lịch âm, Tử Vi, Bát Tự, chọn ngày, phong thủy và văn khấn cho người Việt. Mỗi phép tính lấy từ nguyên văn cổ thư, ghi rõ sách nào, quyển nào.<ul>
 <li><b>Đã đọc 125/161 bộ cổ thư</b> (89 bộ đọc hết)</li>
 <li><b>62.381 câu trích nguyên văn</b>, 99,83% khớp từng chữ (chưa tính 34 bộ đọc tay); 61 điểm tính đã đối chiếu nhiều sách</li>
@@ -62,7 +62,7 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 </tr>
 
 <tr>
-<td valign="top"><b>🩺 QHealth</b><br><a href="https://qhealth.qhome.cloud/">mở web</a><br><sub>Việt · Anh · Nhật</sub></td>
+<td valign="top"><b>🩺 QHealth</b><br><a href="https://health.qhome.cloud/">mở web</a><br><sub>Việt · Anh · Nhật</sub></td>
 <td valign="top">Sổ tay sức khỏe gia đình: ăn gì, uống gì, khám gì ở mỗi độ tuổi.<ul>
 <li>Chất dinh dưỡng, thực phẩm, thuốc và thực phẩm chức năng</li>
 <li>Ghi nguồn từ Bộ Y tế, Viện Dinh dưỡng và WHO</li>
@@ -71,7 +71,7 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 </tr>
 
 <tr>
-<td valign="top"><b>📈 Q Stock</b><br><a href="https://qstock.qhome.cloud/">mở web</a><br><sub>cần mã</sub></td>
+<td valign="top"><b>📈 Q Stock</b><br><a href="https://stock.qhome.cloud/">mở web</a><br><sub>cần mã</sub></td>
 <td valign="top">Dự báo khoảng giá đóng cửa 10 phiên tới.<ul>
 <li>VN-Index và 6 mã cổ phiếu</li>
 <li>Mô hình học máy chạy trên máy ở nhà</li>
@@ -153,6 +153,6 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 
 ## 📫 Liên hệ
 
-<a href="mailto:mquan1192@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://github.com/mquan1192"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a> <a href="https://qhome.cloud/"><img src="https://img.shields.io/badge/Website-qhome.cloud-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Website qhome.cloud" /></a> <a href="https://qlaw.qhome.cloud/"><img src="https://img.shields.io/badge/QLaw-b91c1c?style=flat-square" alt="QLaw" /></a> <a href="https://qmystic.qhome.cloud/"><img src="https://img.shields.io/badge/QMystic-b8892b?style=flat-square" alt="QMystic" /></a>
+<a href="mailto:mquan1192@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://github.com/mquan1192"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a> <a href="https://qhome.cloud/"><img src="https://img.shields.io/badge/Website-qhome.cloud-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Website qhome.cloud" /></a> <a href="https://law.qhome.cloud/"><img src="https://img.shields.io/badge/QLaw-b91c1c?style=flat-square" alt="QLaw" /></a> <a href="https://mystic.qhome.cloud/"><img src="https://img.shields.io/badge/QMystic-b8892b?style=flat-square" alt="QMystic" /></a>
 
 Có góp ý về QHome, QLaw, QMystic hay Q Kit, mở issue ngay trong repo đó.
