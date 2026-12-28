@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f766e,50:6b46c1,100:b91c1c&amp;height=190&amp;section=header&amp;text=Nguyen%20Minh%20Quan&amp;fontSize=44&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Rust%20%C2%B7%20Homelab%20%C2%B7%20AI%20%C2%B7%20Claude%20Code&amp;descSize=18&amp;descAlignY=56&amp;animation=fadeIn" width="100%" alt="Nguyen Minh Quan · Rust, homelab, AI, Claude Code" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Be+Vietnam+Pro&amp;weight=600&amp;size=22&amp;pause=1200&amp;color=6B46C1&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=QHome%3A+trang+ch%E1%BB%A7+c%E1%BA%A3+nh%C3%A0%2C+ch%E1%BA%A1y+tr%C3%AAn+m%C3%A1y+%E1%BB%9F+nh%C3%A0;QLaw%3A+tra+t%E1%BB%9Bi+%C4%91%C3%BAng+%C4%91i%E1%BB%81u+lu%E1%BA%ADt;QMystic%3A+T%E1%BB%AD+Vi%2C+l%E1%BB%8Bch%2C+phong+th%E1%BB%A7y+theo+c%E1%BB%95+th%C6%B0;QHealth%3A+s%E1%BB%95+tay+s%E1%BB%A9c+kh%E1%BB%8Fe+c%C3%B3+ngu%E1%BB%93n;Q+Kit%3A+66+skill+cho+Claude+Code" alt="QHome, QLaw, QMystic, QHealth, Q Kit" />
+<img src="https://readme-typing-svg.demolab.com?font=Be+Vietnam+Pro&amp;weight=600&amp;size=22&amp;pause=1200&amp;color=6B46C1&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=QHome%3A+trang+ch%E1%BB%A7+c%E1%BA%A3+nh%C3%A0%2C+ch%E1%BA%A1y+tr%C3%AAn+m%C3%A1y+%E1%BB%9F+nh%C3%A0;QLaw%3A+tra+t%E1%BB%9Bi+%C4%91%C3%BAng+%C4%91i%E1%BB%81u+lu%E1%BA%ADt;QMystic%3A+T%E1%BB%AD+Vi%2C+l%E1%BB%8Bch%2C+phong+th%E1%BB%A7y+theo+c%E1%BB%95+th%C6%B0;QHealth%3A+s%E1%BB%95+tay+s%E1%BB%A9c+kh%E1%BB%8Fe+c%C3%B3+ngu%E1%BB%93n;Q+Kit%3A+72+skill+cho+Claude+Code" alt="QHome, QLaw, QMystic, QHealth, Q Kit" />
 
 Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho Claude Code
 
@@ -41,10 +41,10 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 <tr>
 <td valign="top"><b>⚖️ QLaw</b><br><a href="https://law.qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/luat-Vietnam">repo</a><br><sub>Rust · Apache 2.0</sub></td>
 <td valign="top">Tra cứu văn bản pháp luật Việt Nam, công khai, không cần đăng nhập.<ul>
-<li>Bản v0.1.10: <b>27.568 văn bản, 383.903 điều</b>, dữ liệu đến 20/12/2026</li>
+<li>Bản v0.1.18: <b>27.631 văn bản, 385.831 điều</b>, dữ liệu đến 26/12/2026</li>
 <li>Gõ có dấu hay không dấu, viết tắt, nói kiểu đời thường; mở thẳng tới điều, khoản</li>
-<li>So nghĩa bằng mô hình nhỏ chạy CPU: văn bản đúng nằm trong 3 kết quả đầu ở 99/115 câu mẫu (chỉ tìm theo từ: 80/115)</li>
-<li>Mô hình lớn chọn 3 điều hợp nhất: có điều đúng ở 87/115 câu</li>
+<li>So nghĩa bằng mô hình nhỏ chạy CPU: văn bản đúng nằm trong 3 kết quả đầu ở 108/115 câu mẫu (chỉ tìm theo từ: 83/115)</li>
+<li>Mô hình lớn chọn 3 điều hợp nhất: có điều đúng ở 104/115 câu</li>
 <li>Mỗi văn bản có Phiếu nguồn để đối chiếu bản gốc</li>
 </ul>
 <img src="assets/qlaw-trang-chu.webp" width="32%" alt="QLaw: trang chủ"> <img src="assets/qlaw-tim-kiem.webp" width="32%" alt="QLaw: kết quả tìm kiếm"> <img src="assets/qlaw-van-ban.webp" width="32%" alt="QLaw: trang văn bản"></td>
@@ -62,17 +62,19 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 </tr>
 
 <tr>
-<td valign="top"><b>🩺 QHealth</b><br><a href="https://health.qhome.cloud/">mở web</a><br><sub>Việt · Anh · Nhật</sub></td>
+<td valign="top"><b>🩺 QHealth</b><br><a href="https://health.qhome.cloud/">mở web</a><br><a href="https://github.com/mquan1192/qhealth">repo</a><br><sub>Rust · Apache 2.0</sub></td>
 <td valign="top">Sổ tay sức khỏe gia đình: ăn gì, uống gì, khám gì ở mỗi độ tuổi.<ul>
-<li>Chất dinh dưỡng, thực phẩm, thuốc và thực phẩm chức năng</li>
-<li>Ghi nguồn từ Bộ Y tế, Viện Dinh dưỡng và WHO</li>
+<li>38 chất dinh dưỡng, 233 thực phẩm; thuốc và thực phẩm chức năng</li>
+<li><b>667 công thức nấu ăn</b> từng bước, có ảnh thật</li>
+<li>467 nguồn, ưu tiên Bộ Y tế, Viện Dinh dưỡng và WHO</li>
+<li>Hỏi như nói chuyện; đơn thuốc mã hóa, mở bằng mật khẩu và PIN</li>
 </ul>
 <img src="assets/qhealth-1.jpg" width="49%" alt="QHealth giao diện sáng"> <img src="assets/qhealth-2.jpg" width="49%" alt="QHealth giao diện tối"></td>
 </tr>
 
 <tr>
 <td valign="top"><b>📈 Q Stock</b><br><a href="https://stock.qhome.cloud/">mở web</a><br><sub>cần mã</sub></td>
-<td valign="top">Dự báo khoảng giá đóng cửa 10 phiên tới.<ul>
+<td valign="top">Dự báo khoảng giá đóng cửa các phiên tới, kèm xác suất tăng, ngang, giảm.<ul>
 <li>VN-Index và 6 mã cổ phiếu</li>
 <li>Mô hình học máy chạy trên máy ở nhà</li>
 </ul>
@@ -102,10 +104,10 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 
 <tr>
 <td valign="top"><b>🧰 Q Kit</b><br><a href="https://github.com/mquan1192/ai-skills">repo</a><br><sub>Rust · Apache 2.0 · Windows, Linux</sub></td>
-<td valign="top">Bộ skill mã nguồn mở cho Claude Code: <b>13 gói, 66 skill</b>.<ul>
+<td valign="top">Bộ skill mã nguồn mở cho Claude Code: <b>13 gói, 72 skill</b>.<ul>
 <li>Tra tri thức dự án kèm nguồn, viết code, viết và dịch Việt – Anh – Nhật, vẽ sơ đồ, soát trước khi gửi</li>
 <li>Router viết bằng Rust nhắc đúng lệnh, khoảng 13,5 ms mỗi câu (một máy Linux)</li>
-<li>372 quy tắc code cho 12 ngôn ngữ, riêng Rust 93</li>
+<li>458 quy tắc code cho 15 ngôn ngữ, riêng Rust 93</li>
 <li>Bản dịch được máy so lại số, ngày, mã với bản gốc</li>
 </ul>
 <img src="assets/qkit-hero.jpg" width="98%" alt="Q Kit: lệnh mẫu và thẻ các gói"></td>
