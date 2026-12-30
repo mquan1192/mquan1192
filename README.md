@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f766e,50:6b46c1,100:b91c1c&amp;height=190&amp;section=header&amp;text=Nguyen%20Minh%20Quan&amp;fontSize=44&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Rust%20%C2%B7%20Homelab%20%C2%B7%20AI%20%C2%B7%20Claude%20Code&amp;descSize=18&amp;descAlignY=56&amp;animation=fadeIn" width="100%" alt="Nguyen Minh Quan · Rust, homelab, AI, Claude Code" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Be+Vietnam+Pro&amp;weight=600&amp;size=22&amp;pause=1200&amp;color=6B46C1&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=QHome%3A+trang+ch%E1%BB%A7+c%E1%BA%A3+nh%C3%A0%2C+ch%E1%BA%A1y+tr%C3%AAn+m%C3%A1y+%E1%BB%9F+nh%C3%A0;QLaw%3A+tra+t%E1%BB%9Bi+%C4%91%C3%BAng+%C4%91i%E1%BB%81u+lu%E1%BA%ADt;QMystic%3A+T%E1%BB%AD+Vi%2C+l%E1%BB%8Bch%2C+phong+th%E1%BB%A7y+theo+c%E1%BB%95+th%C6%B0;QHealth%3A+s%E1%BB%95+tay+s%E1%BB%A9c+kh%E1%BB%8Fe+c%C3%B3+ngu%E1%BB%93n;Q+Kit%3A+72+skill+cho+Claude+Code" alt="QHome, QLaw, QMystic, QHealth, Q Kit" />
+<img src="https://readme-typing-svg.demolab.com?font=Be+Vietnam+Pro&amp;weight=600&amp;size=22&amp;pause=1200&amp;color=6B46C1&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=QHome%3A+trang+ch%E1%BB%A7+c%E1%BA%A3+nh%C3%A0%2C+ch%E1%BA%A1y+tr%C3%AAn+m%C3%A1y+%E1%BB%9F+nh%C3%A0;QLaw%3A+tra+t%E1%BB%9Bi+%C4%91%C3%BAng+%C4%91i%E1%BB%81u+lu%E1%BA%ADt;QMystic%3A+T%E1%BB%AD+Vi%2C+l%E1%BB%8Bch%2C+phong+th%E1%BB%A7y+theo+c%E1%BB%95+th%C6%B0;QHealth%3A+s%E1%BB%95+tay+s%E1%BB%A9c+kh%E1%BB%8Fe+c%C3%B3+ngu%E1%BB%93n;QKit%3A+72+skill+cho+Claude+Code" alt="QHome, QLaw, QMystic, QHealth, QKit" />
 
 Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho Claude Code
 
@@ -11,8 +11,8 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 [![QLaw](https://img.shields.io/badge/QLaw-law.qhome.cloud-b91c1c?style=flat-square)](https://law.qhome.cloud/)
 [![QMystic](https://img.shields.io/badge/QMystic-mystic.qhome.cloud-b8892b?style=flat-square)](https://mystic.qhome.cloud/)
 [![QHealth](https://img.shields.io/badge/QHealth-health.qhome.cloud-15803d?style=flat-square)](https://health.qhome.cloud/)
-[![Q Stock](https://img.shields.io/badge/Q_Stock-cần_mã-0e7490?style=flat-square)](https://stock.qhome.cloud/)
-[![Q Task](https://img.shields.io/badge/Q_Task-wd.qhome.cloud-4d7c0f?style=flat-square)](https://wd.qhome.cloud/)
+[![QStock](https://img.shields.io/badge/QStock-cần_mã-0e7490?style=flat-square)](https://stock.qhome.cloud/)
+[![QTask](https://img.shields.io/badge/QTask-wd.qhome.cloud-4d7c0f?style=flat-square)](https://wd.qhome.cloud/)
 
 **📦 Mã nguồn mở** &nbsp;
 [![qdash](https://img.shields.io/github/v/release/mquan1192/qdash?style=flat-square&label=qdash&color=0f766e&logo=github)](https://github.com/mquan1192/qdash)
@@ -41,7 +41,8 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 <tr>
 <td valign="top"><b>⚖️ QLaw</b><br><a href="https://law.qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/luat-Vietnam">repo</a><br><sub>Rust · Apache 2.0</sub></td>
 <td valign="top">Tra cứu văn bản pháp luật Việt Nam, công khai, không cần đăng nhập.<ul>
-<li>Bản v0.1.18: <b>27.631 văn bản, 385.831 điều</b>, dữ liệu đến 26/12/2026</li>
+<li>Đang chạy v0.1.19: <b>27.648 văn bản, 386.054 điều</b></li>
+<li>Bản v0.1.20 đã phát hành, chờ cài: 27.666 văn bản, 386.453 điều, dữ liệu đến 30/12/2026</li>
 <li>Gõ có dấu hay không dấu, viết tắt, nói kiểu đời thường; mở thẳng tới điều, khoản</li>
 <li>So nghĩa bằng mô hình nhỏ chạy CPU: văn bản đúng nằm trong 3 kết quả đầu ở 108/115 câu mẫu (chỉ tìm theo từ: 83/115)</li>
 <li>Mô hình lớn chọn 3 điều hợp nhất: có điều đúng ở 104/115 câu</li>
@@ -73,15 +74,15 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 </tr>
 
 <tr>
-<td valign="top"><b>📈 Q Stock</b><br><a href="https://stock.qhome.cloud/">mở web</a><br><sub>cần mã</sub></td>
+<td valign="top"><b>📈 QStock</b><br><a href="https://stock.qhome.cloud/">mở web</a><br><sub>cần mã</sub></td>
 <td valign="top">Dự báo khoảng giá đóng cửa các phiên tới, kèm xác suất tăng, ngang, giảm.<ul>
 <li>VN-Index và 6 mã cổ phiếu</li>
 <li>Mô hình học máy chạy trên máy ở nhà</li>
 </ul>
-<img src="assets/ck-1.jpg" width="49%" alt="Q Stock: báo cáo trước phiên"> <img src="assets/ck-2.jpg" width="49%" alt="Q Stock: biểu đồ giá và vùng dự báo"></td>
+<img src="assets/ck-1.jpg" width="49%" alt="QStock: báo cáo trước phiên"> <img src="assets/ck-2.jpg" width="49%" alt="QStock: biểu đồ giá và vùng dự báo"></td>
 </tr>
 
-<td valign="top"><b>✅ Q Task</b><br><a href="https://wd.qhome.cloud/">wd.qhome.cloud</a><br><sub>Next.js · PostgreSQL</sub></td>
+<td valign="top"><b>✅ QTask</b><br><a href="https://wd.qhome.cloud/">wd.qhome.cloud</a><br><sub>Next.js · PostgreSQL</sub></td>
 <td valign="top">Không gian riêng của gia đình: sự kiện, công việc, ngân sách và tài liệu.<ul>
 <li><b>Việc, nhà cung cấp, thanh toán</b> quản lý chung một chỗ; thao tác hàng loạt</li>
 <li><b>Nhập việc từ mẫu do AI tạo</b> hoặc file JSON, xem trước rồi mới lưu, hoàn tác được</li>
@@ -89,30 +90,32 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 <li><b>Đăng nhập Google</b>, có hướng dẫn và tour cho người mới</li>
 <li>Mỗi bản phát hành qua kiểm tự động, review độc lập, sao lưu trước và có đường quay lại</li>
 </ul>
-<img src="assets/qtask-1.jpg" width="49%" alt="Q Task: trang đăng nhập"></td>
+<img src="assets/qtask-1.jpg" width="49%" alt="QTask: trang đăng nhập"></td>
 </tr>
 
 <tr>
-<td valign="top"><b>🏢 Q Platform</b><br><i>Private</i><br><sub>Astro · React · PostgreSQL</sub></td>
+<td valign="top"><b>🏢 QPlatform</b><br><i>Private</i><br><sub>Astro · React · PostgreSQL</sub></td>
 <td valign="top">Nền tảng vận hành kinh doanh theo module cho cửa hàng, dịch vụ nhỏ ở Việt Nam. Ảnh từ bản demo, dữ liệu mẫu.<ul>
 <li><b>Trang công khai</b> cho doanh nghiệp: dịch vụ, bảng giá, thư viện, hỏi đáp, nhận yêu cầu báo giá; sáng và tối</li>
 <li><b>Trang quản trị:</b> dashboard, yêu cầu khách, trang và menu, thư viện ảnh, nhân sự, phân quyền, nhật ký</li>
 <li><b>Hướng tới:</b> báo giá, đơn hàng, thanh toán, đặt cọc, hoàn tiền; POS cho quán cà phê và cửa hàng</li>
 </ul>
-<img src="assets/qp-1.jpg" width="32%" alt="Q Platform: trang công khai, chế độ sáng"> <img src="assets/qp-3.jpg" width="32%" alt="Q Platform: trang công khai, chế độ tối"> <img src="assets/qp-2.jpg" width="32%" alt="Q Platform: dashboard quản trị"></td>
+<img src="assets/qp-1.jpg" width="32%" alt="QPlatform: trang công khai, chế độ sáng"> <img src="assets/qp-3.jpg" width="32%" alt="QPlatform: trang công khai, chế độ tối"> <img src="assets/qp-2.jpg" width="32%" alt="QPlatform: dashboard quản trị"></td>
 </tr>
 
 <tr>
-<td valign="top"><b>🧰 Q Kit</b><br><a href="https://github.com/mquan1192/ai-skills">repo</a><br><sub>Rust · Apache 2.0 · Windows, Linux</sub></td>
+<td valign="top"><b>🧰 QKit</b><br><a href="https://github.com/mquan1192/ai-skills">repo</a><br><sub>Rust · Apache 2.0 · Windows, Linux</sub></td>
 <td valign="top">Bộ skill mã nguồn mở cho Claude Code: <b>13 gói, 72 skill</b>.<ul>
 <li>Tra tri thức dự án kèm nguồn, viết code, viết và dịch Việt – Anh – Nhật, vẽ sơ đồ, soát trước khi gửi</li>
 <li>Router viết bằng Rust nhắc đúng lệnh, khoảng 13,5 ms mỗi câu (một máy Linux)</li>
-<li>458 quy tắc code cho 15 ngôn ngữ, riêng Rust 93</li>
+<li>472 quy tắc code cho 15 ngôn ngữ, riêng Rust 107</li>
 <li>Bản dịch được máy so lại số, ngày, mã với bản gốc</li>
 </ul>
-<img src="assets/qkit-hero.jpg" width="98%" alt="Q Kit: lệnh mẫu và thẻ các gói"></td>
+<img src="assets/qkit-hero.jpg" width="98%" alt="QKit: lệnh mẫu và thẻ các gói"></td>
 </tr>
 </table>
+
+<sub>Ảnh QHome, QLaw, QMystic và QHealth chụp từ mã mới nhất, dữ liệu mẫu hoặc dữ liệu công khai. Một vài thay đổi trong ảnh đang chờ cài.</sub>
 
 ## 🛠️ Công cụ
 
@@ -157,4 +160,4 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 
 <a href="mailto:mquan1192@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://github.com/mquan1192"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a> <a href="https://qhome.cloud/"><img src="https://img.shields.io/badge/Website-qhome.cloud-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Website qhome.cloud" /></a> <a href="https://law.qhome.cloud/"><img src="https://img.shields.io/badge/QLaw-b91c1c?style=flat-square" alt="QLaw" /></a> <a href="https://mystic.qhome.cloud/"><img src="https://img.shields.io/badge/QMystic-b8892b?style=flat-square" alt="QMystic" /></a>
 
-Có góp ý về QHome, QLaw, QMystic hay Q Kit, mở issue ngay trong repo đó.
+Có góp ý về QHome, QLaw, QMystic hay QKit, mở issue ngay trong repo đó.
