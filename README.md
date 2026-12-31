@@ -11,7 +11,7 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 [![QLaw](https://img.shields.io/badge/QLaw-law.qhome.cloud-b91c1c?style=flat-square)](https://law.qhome.cloud/)
 [![QMystic](https://img.shields.io/badge/QMystic-mystic.qhome.cloud-b8892b?style=flat-square)](https://mystic.qhome.cloud/)
 [![QHealth](https://img.shields.io/badge/QHealth-health.qhome.cloud-15803d?style=flat-square)](https://health.qhome.cloud/)
-[![QStock](https://img.shields.io/badge/QStock-cần_mã-0e7490?style=flat-square)](https://stock.qhome.cloud/)
+[![QStock](https://img.shields.io/badge/QStock-cần_đăng_nhập-0e7490?style=flat-square)](https://stock.qhome.cloud/)
 [![QTask](https://img.shields.io/badge/QTask-wd.qhome.cloud-4d7c0f?style=flat-square)](https://wd.qhome.cloud/)
 
 **📦 Mã nguồn mở** &nbsp;
@@ -30,7 +30,7 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 <tr>
 <td valign="top"><b>🏠 QHome</b><br><a href="https://qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/qdash">repo</a><br><sub>Rust · Apache 2.0</sub></td>
 <td valign="top">Một trang để cả nhà xem giờ, lịch âm, thời tiết, tỷ giá, giá vàng, tin tức và mở mọi ứng dụng. Các dịch vụ (mật khẩu, tệp, ảnh, nhạc, phim và những web bên dưới) tự host trên máy chủ ở nhà.<ul>
-<li>Viết lại bằng Rust, một file chạy 9,2 MB, RAM khoảng 10 MB (máy CI, bản 1.1.2)</li>
+<li>Viết lại bằng Rust, một file chạy 13,3 MB, RAM khoảng 12 MB (máy CI, bản 1.9.0, đăng nhập tắt)</li>
 <li>Máy chủ dựng sẵn HTML, người xem không phải chờ nguồn ngoài</li>
 <li>Âm lịch tự viết từ công thức thiên văn của Jean Meeus</li>
 <li>Tiếng Việt và tiếng Anh, giao diện sáng và tối</li>
@@ -41,8 +41,7 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 <tr>
 <td valign="top"><b>⚖️ QLaw</b><br><a href="https://law.qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/luat-Vietnam">repo</a><br><sub>Rust · Apache 2.0</sub></td>
 <td valign="top">Tra cứu văn bản pháp luật Việt Nam, công khai, không cần đăng nhập.<ul>
-<li>Đang chạy v0.1.19: <b>27.648 văn bản, 386.054 điều</b></li>
-<li>Bản v0.1.20 đã phát hành, chờ cài: 27.666 văn bản, 386.453 điều, dữ liệu đến 30/12/2026</li>
+<li>Bản v0.1.21: <b>27.327 văn bản, 386.734 điều</b>, dữ liệu đến 31/12/2026 (đã gỡ 351 bản trùng)</li>
 <li>Gõ có dấu hay không dấu, viết tắt, nói kiểu đời thường; mở thẳng tới điều, khoản</li>
 <li>So nghĩa bằng mô hình nhỏ chạy CPU: văn bản đúng nằm trong 3 kết quả đầu ở 108/115 câu mẫu (chỉ tìm theo từ: 83/115)</li>
 <li>Mô hình lớn chọn 3 điều hợp nhất: có điều đúng ở 104/115 câu</li>
@@ -54,8 +53,8 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 <tr>
 <td valign="top"><b>☯️ QMystic</b><br><a href="https://mystic.qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/khao-huyen-kinh">repo</a><br><sub>Khảo Huyền Kinh · Rust · Apache 2.0</sub></td>
 <td valign="top">Lịch âm, Tử Vi, Bát Tự, chọn ngày, phong thủy và văn khấn cho người Việt. Mỗi phép tính lấy từ nguyên văn cổ thư, ghi rõ sách nào, quyển nào.<ul>
-<li><b>Đã đọc 125/161 bộ cổ thư</b> (89 bộ đọc hết)</li>
-<li><b>62.381 câu trích nguyên văn</b>, 99,83% khớp từng chữ (chưa tính 34 bộ đọc tay); 61 điểm tính đã đối chiếu nhiều sách</li>
+<li><b>Đã đọc 131/167 bộ cổ thư</b> (95 bộ đọc hết)</li>
+<li><b>62.381 câu trích nguyên văn</b>, 99,83% khớp từng chữ (chưa tính 40 bộ đọc tay); 62 điểm tính đã đối chiếu nhiều sách</li>
 <li>Chọn ngày cho 93 việc; la bàn 24 sơn, Bát Trạch, Huyền Không, Thước Lỗ Ban</li>
 <li>Viết lại từ Python sang Rust: một lá số Tử Vi từ 92,3 ms xuống 3,1 ms</li>
 </ul>
@@ -65,16 +64,16 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 <tr>
 <td valign="top"><b>🩺 QHealth</b><br><a href="https://health.qhome.cloud/">mở web</a><br><a href="https://github.com/mquan1192/qhealth">repo</a><br><sub>Rust · Apache 2.0</sub></td>
 <td valign="top">Sổ tay sức khỏe gia đình: ăn gì, uống gì, khám gì ở mỗi độ tuổi.<ul>
-<li>38 chất dinh dưỡng, 233 thực phẩm; thuốc và thực phẩm chức năng</li>
+<li>38 chất dinh dưỡng, 239 thực phẩm; thuốc và thực phẩm chức năng</li>
 <li><b>667 công thức nấu ăn</b> từng bước, có ảnh thật</li>
-<li>467 nguồn, ưu tiên Bộ Y tế, Viện Dinh dưỡng và WHO</li>
-<li>Hỏi như nói chuyện; đơn thuốc mã hóa, mở bằng mật khẩu và PIN</li>
+<li>484 nguồn, ưu tiên Bộ Y tế, Viện Dinh dưỡng và WHO</li>
+<li>Hỏi như nói chuyện; đăng nhập QHome để lưu món yêu thích; đơn thuốc mã hóa, cần được bật và nhập PIN</li>
 </ul>
 <img src="assets/qhealth-1.jpg" width="49%" alt="QHealth giao diện sáng"> <img src="assets/qhealth-2.jpg" width="49%" alt="QHealth giao diện tối"></td>
 </tr>
 
 <tr>
-<td valign="top"><b>📈 QStock</b><br><a href="https://stock.qhome.cloud/">mở web</a><br><sub>cần mã</sub></td>
+<td valign="top"><b>📈 QStock</b><br><a href="https://stock.qhome.cloud/">mở web</a><br><sub>cần đăng nhập</sub></td>
 <td valign="top">Dự báo khoảng giá đóng cửa các phiên tới, kèm xác suất tăng, ngang, giảm.<ul>
 <li>VN-Index và 6 mã cổ phiếu</li>
 <li>Mô hình học máy chạy trên máy ở nhà</li>
@@ -115,7 +114,7 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 </tr>
 </table>
 
-<sub>Ảnh QHome, QLaw, QMystic và QHealth chụp từ mã mới nhất, dữ liệu mẫu hoặc dữ liệu công khai. Một vài thay đổi trong ảnh đang chờ cài.</sub>
+<sub>Ảnh QHome, QLaw, QMystic và QHealth chụp từ mã mới nhất, dữ liệu mẫu hoặc dữ liệu công khai.</sub>
 
 ## 🛠️ Công cụ
 
