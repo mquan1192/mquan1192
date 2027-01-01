@@ -28,7 +28,7 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 <tr><th width="190">Dự án</th><th>Mô tả, tính năng và ảnh chụp</th></tr>
 
 <tr>
-<td valign="top"><b>🏠 QHome</b><br><a href="https://qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/qdash">repo</a><br><sub>Rust · Apache 2.0</sub></td>
+<td valign="top"><img src="assets/logo/qhome.svg" width="56" alt="Logo QHome"><br><b>QHome</b><br><a href="https://qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/qdash">repo</a><br><sub>Rust · Apache 2.0</sub></td>
 <td valign="top">Một trang để cả nhà xem giờ, lịch âm, thời tiết, tỷ giá, giá vàng, tin tức và mở mọi ứng dụng. Các dịch vụ (mật khẩu, tệp, ảnh, nhạc, phim và những web bên dưới) tự host trên máy chủ ở nhà.<ul>
 <li>Viết lại bằng Rust, một file chạy 13,3 MB, RAM khoảng 12 MB (máy CI, bản 1.9.0, đăng nhập tắt)</li>
 <li>Máy chủ dựng sẵn HTML, người xem không phải chờ nguồn ngoài</li>
@@ -39,9 +39,9 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 </tr>
 
 <tr>
-<td valign="top"><b>⚖️ QLaw</b><br><a href="https://law.qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/luat-Vietnam">repo</a><br><sub>Rust · Apache 2.0</sub></td>
+<td valign="top"><img src="assets/logo/qlaw.svg" width="56" alt="Logo QLaw"><br><b>QLaw</b><br><a href="https://law.qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/luat-Vietnam">repo</a><br><sub>Rust · Apache 2.0</sub></td>
 <td valign="top">Tra cứu văn bản pháp luật Việt Nam, công khai, không cần đăng nhập.<ul>
-<li>Bản v0.1.21: <b>27.327 văn bản, 386.734 điều</b>, dữ liệu đến 31/12/2026 (đã gỡ 351 bản trùng)</li>
+<li>Bản v0.1.22: <b>27.355 văn bản, 387.147 điều</b></li>
 <li>Gõ có dấu hay không dấu, viết tắt, nói kiểu đời thường; mở thẳng tới điều, khoản</li>
 <li>So nghĩa bằng mô hình nhỏ chạy CPU: văn bản đúng nằm trong 3 kết quả đầu ở 108/115 câu mẫu (chỉ tìm theo từ: 83/115)</li>
 <li>Mô hình lớn chọn 3 điều hợp nhất: có điều đúng ở 104/115 câu</li>
@@ -51,7 +51,7 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 </tr>
 
 <tr>
-<td valign="top"><b>☯️ QMystic</b><br><a href="https://mystic.qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/khao-huyen-kinh">repo</a><br><sub>Khảo Huyền Kinh · Rust · Apache 2.0</sub></td>
+<td valign="top"><img src="assets/logo/qmystic.svg" width="56" alt="Logo QMystic"><br><b>QMystic</b><br><a href="https://mystic.qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/khao-huyen-kinh">repo</a><br><sub>Khảo Huyền Kinh · Rust · Apache 2.0</sub></td>
 <td valign="top">Lịch âm, Tử Vi, Bát Tự, chọn ngày, phong thủy và văn khấn cho người Việt. Mỗi phép tính lấy từ nguyên văn cổ thư, ghi rõ sách nào, quyển nào.<ul>
 <li><b>Đã đọc 131/167 bộ cổ thư</b> (95 bộ đọc hết)</li>
 <li><b>62.381 câu trích nguyên văn</b>, 99,83% khớp từng chữ (chưa tính 40 bộ đọc tay); 62 điểm tính đã đối chiếu nhiều sách</li>
@@ -62,18 +62,18 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 </tr>
 
 <tr>
-<td valign="top"><b>🩺 QHealth</b><br><a href="https://health.qhome.cloud/">mở web</a><br><a href="https://github.com/mquan1192/qhealth">repo</a><br><sub>Rust · Apache 2.0</sub></td>
+<td valign="top"><img src="assets/logo/qhealth.svg" width="56" alt="Logo QHealth"><br><b>QHealth</b><br><a href="https://health.qhome.cloud/">mở web</a><br><a href="https://github.com/mquan1192/qhealth">repo</a><br><sub>Rust · Apache 2.0</sub></td>
 <td valign="top">Sổ tay sức khỏe gia đình: ăn gì, uống gì, khám gì ở mỗi độ tuổi.<ul>
 <li>38 chất dinh dưỡng, 239 thực phẩm; thuốc và thực phẩm chức năng</li>
 <li><b>667 công thức nấu ăn</b> từng bước, có ảnh thật</li>
 <li>484 nguồn, ưu tiên Bộ Y tế, Viện Dinh dưỡng và WHO</li>
-<li>Hỏi như nói chuyện; đăng nhập QHome để lưu món yêu thích; đơn thuốc mã hóa, cần được bật và nhập PIN</li>
+<li>Hỏi như nói chuyện; đăng nhập QHome để lưu món yêu thích; đơn thuốc mã hóa, chỉ tài khoản được bật quyền xem được</li>
 </ul>
 <img src="assets/qhealth-1.jpg" width="49%" alt="QHealth giao diện sáng"> <img src="assets/qhealth-2.jpg" width="49%" alt="QHealth giao diện tối"></td>
 </tr>
 
 <tr>
-<td valign="top"><b>📈 QStock</b><br><a href="https://stock.qhome.cloud/">mở web</a><br><sub>cần đăng nhập</sub></td>
+<td valign="top"><img src="assets/logo/qstock.svg" width="56" alt="Logo QStock"><br><b>QStock</b><br><a href="https://stock.qhome.cloud/">mở web</a><br><sub>cần đăng nhập</sub></td>
 <td valign="top">Dự báo khoảng giá đóng cửa các phiên tới, kèm xác suất tăng, ngang, giảm.<ul>
 <li>VN-Index và 6 mã cổ phiếu</li>
 <li>Mô hình học máy chạy trên máy ở nhà</li>
@@ -81,7 +81,7 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 <img src="assets/ck-1.jpg" width="49%" alt="QStock: báo cáo trước phiên"> <img src="assets/ck-2.jpg" width="49%" alt="QStock: biểu đồ giá và vùng dự báo"></td>
 </tr>
 
-<td valign="top"><b>✅ QTask</b><br><a href="https://wd.qhome.cloud/">wd.qhome.cloud</a><br><sub>Next.js · PostgreSQL</sub></td>
+<td valign="top"><img src="assets/logo/qtask.svg" width="56" alt="Logo QTask"><br><b>QTask</b><br><a href="https://wd.qhome.cloud/">wd.qhome.cloud</a><br><sub>Next.js · PostgreSQL</sub></td>
 <td valign="top">Không gian riêng của gia đình: sự kiện, công việc, ngân sách và tài liệu.<ul>
 <li><b>Việc, nhà cung cấp, thanh toán</b> quản lý chung một chỗ; thao tác hàng loạt</li>
 <li><b>Nhập việc từ mẫu do AI tạo</b> hoặc file JSON, xem trước rồi mới lưu, hoàn tác được</li>
@@ -93,7 +93,7 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 </tr>
 
 <tr>
-<td valign="top"><b>🏢 QPlatform</b><br><i>Private</i><br><sub>Astro · React · PostgreSQL</sub></td>
+<td valign="top"><img src="assets/logo/qplatform.svg" width="56" alt="Logo QPlatform"><br><b>QPlatform</b><br><i>Private</i><br><sub>Astro · React · PostgreSQL</sub></td>
 <td valign="top">Nền tảng vận hành kinh doanh theo module cho cửa hàng, dịch vụ nhỏ ở Việt Nam. Ảnh từ bản demo, dữ liệu mẫu.<ul>
 <li><b>Trang công khai</b> cho doanh nghiệp: dịch vụ, bảng giá, thư viện, hỏi đáp, nhận yêu cầu báo giá; sáng và tối</li>
 <li><b>Trang quản trị:</b> dashboard, yêu cầu khách, trang và menu, thư viện ảnh, nhân sự, phân quyền, nhật ký</li>
@@ -103,7 +103,7 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 </tr>
 
 <tr>
-<td valign="top"><b>🧰 QKit</b><br><a href="https://github.com/mquan1192/ai-skills">repo</a><br><sub>Rust · Apache 2.0 · Windows, Linux</sub></td>
+<td valign="top"><img src="assets/logo/qkit.svg" width="56" alt="Logo QKit"><br><b>QKit</b><br><a href="https://github.com/mquan1192/ai-skills">repo</a><br><sub>Rust · Apache 2.0 · Windows, Linux</sub></td>
 <td valign="top">Bộ skill mã nguồn mở cho Claude Code: <b>13 gói, 72 skill</b>.<ul>
 <li>Tra tri thức dự án kèm nguồn, viết code, viết và dịch Việt – Anh – Nhật, vẽ sơ đồ, soát trước khi gửi</li>
 <li>Router viết bằng Rust nhắc đúng lệnh, khoảng 13,5 ms mỗi câu (một máy Linux)</li>
