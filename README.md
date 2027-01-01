@@ -41,7 +41,7 @@ Tự dựng homelab, viết web tra cứu cho người Việt và công cụ cho
 <tr>
 <td valign="top"><img src="assets/logo/qlaw.svg" width="56" alt="Logo QLaw"><br><b>QLaw</b><br><a href="https://law.qhome.cloud/">mở web</a> · <a href="https://github.com/mquan1192/luat-Vietnam">repo</a><br><sub>Rust · Apache 2.0</sub></td>
 <td valign="top">Tra cứu văn bản pháp luật Việt Nam, công khai, không cần đăng nhập.<ul>
-<li>Bản v0.1.22: <b>27.355 văn bản, 387.147 điều</b></li>
+<li>Bản v0.1.23: <b>27.355 văn bản, 387.157 điều</b></li>
 <li>Gõ có dấu hay không dấu, viết tắt, nói kiểu đời thường; mở thẳng tới điều, khoản</li>
 <li>So nghĩa bằng mô hình nhỏ chạy CPU: văn bản đúng nằm trong 3 kết quả đầu ở 108/115 câu mẫu (chỉ tìm theo từ: 83/115)</li>
 <li>Mô hình lớn chọn 3 điều hợp nhất: có điều đúng ở 104/115 câu</li>
